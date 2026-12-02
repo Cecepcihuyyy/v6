@@ -1,0 +1,16 @@
+# OPSIONAL. Render hanya perlu jika memilih transport Socket.io (VITE_CLASS_TRANSPORT=socket).
+# Default proyek ini TIDAK memerlukan Render: server kelas berjalan sebagai fungsi di Vercel/Netlify (lihat DEPLOY.md).
+services:
+  - type: web
+    name: golden-age-kelas
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm run start:server
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      # Isi dengan alamat Vercel, mis. https://nama-proyek.vercel.app (isi di dashboard Render)
+      - key: CORS_ORIGIN
+        sync: false

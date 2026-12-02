@@ -1,0 +1,51 @@
+[
+  {
+    "id": "npc_harun",
+    "name": "Harun ar-Rasyid",
+    "role": "Caliph",
+    "period": "786–809 M",
+    "costume": "Jubah khalifah Abbasiyah, sorban, sabuk kain, warna marun-emas",
+    "game_function": "NPC utama di istana; memberi misi tentang tata kelola Baghdad",
+    "note": "Dialog dan tindakan harus ditulis sesuai sumber sejarah yang dipakai."
+  },
+  {
+    "id": "npc_mamun",
+    "name": "Al-Ma'mun",
+    "role": "Caliph",
+    "period": "813–833 M",
+    "costume": "Jubah khalifah biru tua/emas, sorban, aksesori sederhana",
+    "game_function": "Quest pengembangan Bait al-Hikmah dan gerakan penerjemahan"
+  },
+  {
+    "id": "npc_khwarizmi",
+    "name": "Al-Khwarizmi",
+    "role": "Mathematician",
+    "period": "abad ke-9 M",
+    "costume": "Jubah ilmuwan, sorban sederhana, gulungan manuskrip",
+    "game_function": "Puzzle angka, aljabar, dan pengenalan kontribusi ilmuwan"
+  },
+  {
+    "id": "npc_bimaristan",
+    "name": "Tabib Bimaristan",
+    "role": "Physician",
+    "period": "Era Abbasiyah",
+    "costume": "Jubah tabib, tas obat, manuskrip medis",
+    "game_function": "Misi pengenalan ilmu kedokteran dan rumah sakit"
+  },
+  {
+    "id": "npc_baitulhikmah",
+    "name": "Penjaga Bait al-Hikmah",
+    "role": "Librarian",
+    "period": "Era Abbasiyah",
+    "costume": "Jubah pustakawan, ikat kepala, kitab",
+    "game_function": "Misi pencarian dan klasifikasi manuskrip"
+  },
+  {
+    "id": "npc_student",
+    "name": "Murid Baghdad",
+    "role": "Student",
+    "period": "Era Abbasiyah",
+    "costume": "Tunik sederhana, sabuk kain, tanpa atribut modern",
+    "game_function": "NPC pendamping dan pemberi side quest"
+  }
+]

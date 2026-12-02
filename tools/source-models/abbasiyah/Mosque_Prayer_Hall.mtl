@@ -1,0 +1,24 @@
+newmtl cream
+Kd 0.88 0.81 0.65
+Ka 0.15 0.15 0.15
+Ks 0.08 0.08 0.08
+Ns 16
+
+newmtl sandstone
+Kd 0.82 0.68 0.48
+Ka 0.15 0.15 0.15
+Ks 0.08 0.08 0.08
+Ns 16
+
+newmtl stone
+Kd 0.66 0.53 0.37
+Ka 0.15 0.15 0.15
+Ks 0.08 0.08 0.08
+Ns 16
+
+newmtl turquoise
+Kd 0.08 0.42 0.43
+Ka 0.15 0.15 0.15
+Ks 0.08 0.08 0.08
+Ns 16
+
